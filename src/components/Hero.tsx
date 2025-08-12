@@ -68,7 +68,7 @@ const Hero = () => {
               <div className="w-full h-full rounded-2xl bg-surface-elevated flex items-center justify-center overflow-hidden">
                 <div className="w-[95%] h-[95%] rounded-xl bg-gradient-to-br from-text-muted/10 to-text-muted/5 flex items-center justify-center backdrop-blur-sm overflow-hidden">
                   <img
-                    src="profile.jpg"
+                    src="naresh.jpg"
                     alt="Naresh MKS"
                     className="w-full h-full object-cover rounded-xl"
                   />
