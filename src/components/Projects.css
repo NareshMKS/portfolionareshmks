@@ -1,0 +1,22 @@
+.custom-swiper {
+  position: relative;
+  overflow: hidden;
+  padding-left: 0;
+  padding-right: 0;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.custom-swiper img {
+  height: auto;
+  object-fit: cover;
+}
+
+/* Mobile image height adjustment */
+@media (max-width: 640px) {
+  .custom-swiper img {
+    height: 12rem;
+    object-fit: cover;
+  }
+}
+
