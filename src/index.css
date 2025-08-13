@@ -7,6 +7,7 @@
 /* Professional Portfolio Design System - All colors MUST be HSL */
 
 @layer base {
+
 :root {
   /* Core Background & Text */
   --background: 210 60% 98%;       /* very light blue */
@@ -388,3 +389,23 @@
 .animate-pulse-slow {
   animation: pulse 4s ease-in-out infinite;
 }
+
+@keyframes slideIn {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(0); }
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(10px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes borderGlow {
+  0% { border-color: rgba(255,255,255,0.1); box-shadow: 0 0 5px rgba(0,255,255,0.3); }
+  50% { border-color: rgba(0,255,255,0.5); box-shadow: 0 0 15px rgba(0,255,255,0.5); }
+  100% { border-color: rgba(255,255,255,0.1); box-shadow: 0 0 5px rgba(0,255,255,0.3); }
+}
+
+.animate-slideIn { animation: slideIn 0.5s ease forwards; }
+.animate-fadeIn { animation: fadeIn 0.4s ease forwards; }
+.animate-borderGlow { animation: borderGlow 3s infinite ease-in-out; }
